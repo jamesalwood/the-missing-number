@@ -1,0 +1,45 @@
+Audit log and optimization experiments — 10 December 2026
+
+Baseline: 129180 syntax characters in F; 2424209 in G; 2919039 decimal digits.
+The baseline independent verifier was rerun: all structural, diagonal,
+digest, and four modular checks passed.
+Source audit (manual reasoning, assisted by the generating AI; not independent
+review) found the following:
+- Prefix grammar and sentinel encoding: unambiguous, reversible.
+- Three propositional Hilbert schemas, two quantifier schemas, two equality
+  schemas, MP and generalization: matched to the documented calculus.
+- Six basic arithmetic axioms, and induction for arbitrary formulas with
+  parameters: matched to documented schemas; predecessor-or-zero derivable.
+- Formation rows require previous term/formula judgments. NF and SUB branches
+  use syntactic decomposition, enforce binder conditions, and allow an identity
+  substitution when no free occurrence exists. Soundness/completeness follows
+  by structural induction; no exhaustive test of the emitted relation.
+- CAT chooses the highest power of two below a sentinel code; beta gives unique
+  remainders; CRT proves existence for finite lists. Row index decreases in all
+  premises. Soundness/completeness is by induction on certificate rows.
+- Diagonal prefix and numeral term checked by independent decoding.
+- Fixed witness checks are provable in PA (including finite bounded universal
+  checks). This gives the conditional unprovability argument.
+No concrete mathematical defect was identified in this audit; this is not a
+formal proof or a certification of the entire implementation.
+
+Experiments, same hexadecimal code throughout:
+Version                                  F chars      G chars     digits
+Original                                 129180       2424209     2919039 exact
+CAT, radix packing, alpha, base4 constants 68394       1055258     1270658 exact
+Skip closed field bounds, omit high zeros  49020        757938      912649 exact
+Bound base4 diagonal term                  48852        462366      556745 exact
+Bound base8 diagonal term                  52274        456161      549273 exact
+Bound base16 diagonal term                 61122        638404      768716 exact
+
+All listed lengths were confirmed by exact decimal conversion. Selected
+base8 is the shortest of these variants.
+Exact final conversion round trip via GMP; independent grammar, binding,
+diagonal and modular checks all passed. De Bruijn fingerprint of raw and
+alpha-renamed template matched (temporarily replace construct.rename by the
+identity and regenerate; compare verify.parse(raw) and verify.parse(F)).
+
+Future review priorities: independent line-by-line verification of every
+rule in valid(); independently formalize the local certificate soundness
+and completeness lemma, and the witness-provability lemma; benchmark more
+compact syntax encodings/arithmetizations only after establishing these.
