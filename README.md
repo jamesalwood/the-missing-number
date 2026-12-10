@@ -4,6 +4,15 @@
 
 Can we calculate, in decimal, a natural number encoding a sentence of full first-order Peano Arithmetic (PA) that asserts its own unprovability? How small can we make it under a fixed, uniform coding?
 
+## The story behind the challenge
+
+Fifty years after first encountering Gödel's proof at the age of sixteen, I returned to it with a question inspired by Roger Penrose's *The Emperor's New Mind*.
+
+Read the introductory essay on Substack:
+
+[A Fifty-Year Encounter with Gödel's Proof](https://themissingnumber.substack.com/p/a-fifty-year-encounter-with-godels)
+
+
 ## Status: provisional candidate, not independently verified
 
 Version 0.2 contains a candidate integer of **549,273 decimal digits**, down from 2,919,039 in an earlier construction. The candidate, code and mathematical arguments are published for scrutiny, not as a certified result or a claim of historical priority. The research question and direction were supplied by the human project initiator; ChatGPT generated substantial parts of the mathematical construction, software, checks and exposition. Independent expert or proof-assistant validation has not yet been obtained.
