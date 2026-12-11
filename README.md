@@ -12,7 +12,20 @@ Read the introductory essay on Substack:
 
 [A Fifty-Year Encounter with Gödel's Proof](https://themissingnumber.substack.com/p/a-fifty-year-encounter-with-godels)
 
+## The Terminal-Digits Puzzle
 
+Three starting integers, a collection of elementary arithmetic operations, and a particular 549,273-digit target integer.
+
+Can any finite succession of the permitted operations produce an integer ending in the digits of the target?
+
+The problem can be investigated without any knowledge of mathematical logic or Gödel's incompleteness theorem.
+
+- [The numerical puzzle and complete rules](NUMBER_PUZZLE.md)
+- [Python implementation](number_puzzle.py)
+- [The complete target integer](integer.txt)
+- [Mathematical explanation (spoiler!)](PUZZLE_EXPLANATION.md)
+
+Readers are encouraged to explore the numerical puzzle before reading its mathematical explanation. Verification, corrections, simplifications, and alternative constructions are warmly invited.
 ## Status: provisional candidate, not independently verified
 
 Version 0.2 contains a candidate integer of **549,273 decimal digits**, down from 2,919,039 in an earlier construction. The candidate, code and mathematical arguments are published for scrutiny, not as a certified result or a claim of historical priority. The research question and direction were supplied by the human project initiator; ChatGPT generated substantial parts of the mathematical construction, software, checks and exposition. Independent expert or proof-assistant validation has not yet been obtained.
