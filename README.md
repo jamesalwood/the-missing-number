@@ -20,6 +20,12 @@ Can any finite succession of the permitted operations produce an integer ending 
 
 The problem can be investigated without any knowledge of mathematical logic or Gödel's incompleteness theorem.
 
+Read the accompanying essay, which explores the comparison with prime numbers and the distinction between a numerical fact and the mathematical reasoning required to establish it.
+
+[Can You Make a Number End in These Digits?](https://themissingnumber.substack.com/p/can-you-make-a-number-end-in-these)
+
+
+
 - [The numerical puzzle and complete rules](NUMBER_PUZZLE.md)
 - [Python implementation](number_puzzle.py)
 - [The complete target integer](integer.txt)
