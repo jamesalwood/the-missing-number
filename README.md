@@ -8,6 +8,7 @@ Presented with three starting integers, arithmetic rules, and a 549,273-digit ta
 
 The experiment raises interesting questions about mathematical insight, artificial intelligence, and the philosophical implications of Gödel's incompleteness theorems.
 
+- [Read the published essay: I Gave a Computer an Arithmetic Puzzle. It Found Gödel](https://themissingnumber.substack.com/p/i-gave-a-computer-an-arithmetic-puzzle)
 - [Read the experiment and methodology](CLAUDE_EXPERIMENT.md)
 - [Download the experimental materials and verification scripts](claude-experiment.zip)
 
