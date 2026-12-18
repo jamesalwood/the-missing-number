@@ -1,5 +1,22 @@
 # The Missing Number
 
+## New: I Gave a Computer an Arithmetic Puzzle. It Found Gödel.
+
+Could an AI independently discover the Gödelian structure hidden within a purely numerical puzzle?
+
+Presented with three starting integers, arithmetic rules, and a 549,273-digit target integer, with web search disabled and no mention of Gödel or Peano Arithmetic, Claude reconstructed the underlying formal system, identified the diagonal construction, and developed a conditional argument for the target's unreachability.
+
+The experiment raises interesting questions about mathematical insight, artificial intelligence, and the philosophical implications of Gödel's incompleteness theorems.
+
+- [Read the experiment and methodology](CLAUDE_EXPERIMENT.md)
+- [Download the experimental materials and verification scripts](claude-experiment.zip)
+
+The construction remains open to independent mathematical verification.
+
+---
+
+## The Original Challenge
+
 **An open mathematical experiment inspired by Gödel and Penrose.**
 
 Can we calculate, in decimal, a natural number encoding a sentence of full first-order Peano Arithmetic (PA) that asserts its own unprovability? How small can we make it under a fixed, uniform coding?
